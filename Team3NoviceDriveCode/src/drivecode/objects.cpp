@@ -2,7 +2,7 @@
 
 pros::MotorGroup leftMotors({6, 11, 19},pros::MotorGears::blue);
 pros::MotorGroup rightMotors({-10, -3, -16},pros::MotorGears::blue);
-pros::Motor intake(5, pros::MotorGears::blue);
+pros::Motor intake(11, pros::MotorGears::blue);
 
 
 lemlib::Drivetrain drivetrain(
