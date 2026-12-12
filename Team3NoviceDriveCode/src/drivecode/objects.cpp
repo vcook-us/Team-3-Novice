@@ -1,7 +1,7 @@
 #include "drivecode/objects.hpp"
 
-pros::MotorGroup leftMotors({2, 3, 19},pros::MotorGears::blue);
-pros::MotorGroup rightMotors({-6, -7, -20},pros::MotorGears::blue);
+pros::MotorGroup leftMotors({2, 3, 20},pros::MotorGears::blue);
+pros::MotorGroup rightMotors({-6, -7, -19},pros::MotorGears::blue);
 pros::Motor intake(5, pros::MotorGears::blue);
 
 
